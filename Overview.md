@@ -18,7 +18,7 @@ When the MMS model was trained, they kept some books of the New Testament (John 
 
 But when training for the purpose of QA, we will be doing training and ASR on the exact same data.  We do not need to develop a generalized model like MMS.  Instead, we can train the model with all of the data, and do ASR on the same data.  In AI terminology, we can have the model memorize the data.
 
-Using this method of model design and tuning, it has been possible to produce results that have 1/4 as many extraneous errors as was produced by the MMS model.
+Using this method of model design and tuning, it has been possible to produce results that have 1/4 as many inserted and deleted characters as was produced by the MMS model.
 
 ### Filtering Training Data
 
