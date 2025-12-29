@@ -6,7 +6,7 @@ The Arti program was developed for QA to ensure the correctness of Bible audio f
 
 ## Current Approaches
 
-### Multi-linqual Models
+### Multi-lingual Models
 
 Existing multilingual models, such as Whisper, MMS, and OMNI would seem to be ideally suited to this task, except that the New Testament is usually the first audio produced in any small population language.  So, that when intending to QA a New Testament, it would be rare that the model has already been trained in that language.  In a recently seen sample of audios to QA, about 1 in 10 were languages in which MMS had been trained.
 
